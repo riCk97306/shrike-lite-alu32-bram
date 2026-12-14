@@ -1,0 +1,23 @@
+
+4. Printing statistics.
+
+=== main ===
+
+   Number of wires:                287
+   Number of wire bits:           1413
+   Number of public wires:         287
+   Number of public wire bits:    1413
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                638
+     CARRY4                          7
+     FDRE                          210
+     FDSE                            3
+     INV                             3
+     LUT2                           51
+     LUT3                           27
+     LUT4                           80
+     LUT5                          140
+     LUT6                          117
+

@@ -1,0 +1,45 @@
+####   Resource Utilization Report   ####
+
+    Top level module name: main
+
+    Resource usage:
+
+        CLB LUT5s:    229/1120 (20.45%)
+            Lut5:                          229 (20.45%)
+            Lut5 for Shift-register:       0 (0.00%)
+            Lut5 for Distributed memory:   0 (0.00%)
+
+        FFs:    51
+        CLB FFs: 44/1120 (3.93%)
+        IOB FFs: 7/736 (0.95%)
+
+        CLBs:      41/140 (29.29%)
+        Tiles:     1/1 (100.00%)
+
+        RTL Input ports:     9 
+        RTL Output ports:    62 
+        GPIOs:               5/19 (26.32%)
+
+        PLLs:        1/1 (100.00%)
+        OSCs:        1/1 (100.00%)
+        4k BRAMs:    1/8 (12.50%)
+
+        1 Clock
+           Clock 0: net     2, CLK, Fanout: 22 CLBs
+
+####   Resource Utilization Complete   ####
+
+TILE-REQ:		0		0		0		1
+
+### Total FPGA resources from current floorplan: ###
+                       184 IOBs
+                       140 Logic 6-LUT CLBs
+                              40 CLBs support RAM/SR
+
+Usage of Logic CLBs is 29.3%.
+    Logic-Memory CLB for RAM/Shift-Register is 0.0%.
+Usage of LUTs is 27.5%.
+    dual-LUTs is 11.1%.
+Usage of FF is 6.2%.
+    dual-FF is 1.6%.
+Usage of IO CLB is 19.6%.
