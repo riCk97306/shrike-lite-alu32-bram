@@ -1,6 +1,6 @@
 # Shrike Lite 32-Bit BRAM-Sliced FPGA ALU (V1 → V5)
 
-An original, hardware-verified **32-Bit Arithmetic Logic Unit (ALU)** with hardware **32×32→64-bit Multiplication**, **32÷32-bit Restoring Division**, full status flags (`C, Z, N, V, D`), and an **RP2040 72-bit SPI Slave** interface—iteratively optimized across **five architectural revisions (V1–V5)** on the **Vicharak Shrike Lite** (RP2040 + Renesas ForgeFPGA `SLG47910V`).
+An original, hardware-verified **32-Bit Arithmetic Logic Unit (ALU)** with hardware $\color{#e11d48}{\textbf{32×32→64-bit Multiplication, 32÷32-bit Restoring Division}}$, full status flags (`C, Z, N, V, D`), and an **RP2040 72-bit SPI Slave** interface—iteratively optimized across **five architectural revisions (V1–V5)** on the **Vicharak Shrike Lite** (RP2040 + Renesas ForgeFPGA `SLG47910V`).
 
 > **Repository:** [`riCk97306/shrike-lite-alu32-bram`](https://github.com/riCk97306/shrike-lite-alu32-bram) · **Interactive 3D Workbench:** [`riCk97306.github.io/fpga-verilog`](https://rick97306.github.io/fpga-verilog/)
 
