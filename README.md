@@ -8,11 +8,7 @@ An original, hardware-verified **32-Bit Arithmetic Logic Unit (ALU)** with hardw
 [![Benchmark Study](https://img.shields.io/badge/Markdown-PAPER.md-222222?style=for-the-badge)](./PAPER.md)
 [![License: MIT Attribution](https://img.shields.io/badge/License-MIT%20(Original%20Hardware)-blue.svg?style=for-the-badge)](./LICENSE)
 
----
-
-### Video Walkthrough — Coming Soon
-
-![32-Bit FPGA ALU Video Walkthrough Coming Soon](./docs/charts/alu32-video-coming-soon.svg)
+![Vicharak Shrike Lite FPGA Board 3D Render](./shrike-lite-3d.png)
 
 ---
 
@@ -84,3 +80,9 @@ vvp v4.vvp
 ## License
 
 Copyright © 2026 **Rick Ghosh**. Licensed under the **MIT License with Original Hardware Attribution** — see [LICENSE](./LICENSE).
+
+---
+
+## Video Walkthrough
+
+**Video Link:** *Coming Soon* — Full hardware demonstration and walkthrough on the Vicharak Shrike Lite will be linked here once published.
