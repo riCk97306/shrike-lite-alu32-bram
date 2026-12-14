@@ -59,6 +59,26 @@ Checked against Vicharak's official `shrike-main/examples/` repository (32 offic
 
 ---
 
+## Real Hardware Verification (Vicharak Shrike-Lite · `COM4`)
+
+Verified end-to-end on physical **Vicharak Shrike-Lite** hardware (`USB CDC COM4 → RP2040 → 72-bit SPI → ForgeFPGA`) using **FPGA ALU Studio**:
+
+| Operation | `TX` Frame | `RX` Response | USB RTT |
+| :--- | :--- | :--- | :---: |
+| **`ADD` (`100 + 25`)** | `0x00,100,25` | `OK,0,125,0` | 10.42 ms |
+| **`DIV` (`100 ÷ 25`)** | `0x09,100,25` | `OK,0,4,0` | 10.53 ms |
+| **`MUL` (`100 × 25`)** | `0x0A,100,25` | `OK,0,2500,0` | 10.11 ms |
+
+![Shrike-Lite Hardware Setup](./docs/hardware/hw_board_setup.jpg)
+
+| `ADD` (`100 + 25 = 125`) | `DIV` (`100 ÷ 25 = 4`) | `MUL` (`100 × 25 = 2,500`) |
+| :---: | :---: | :---: |
+| ![ADD](./docs/hardware/hw_add_100_25.png) | ![DIV](./docs/hardware/hw_div_100_25.png) | ![MUL](./docs/hardware/hw_mul_100_25.png) |
+
+**Hardware Demo Video:** [`docs/hardware/hw_demo.mp4`](./docs/hardware/hw_demo.mp4)
+
+---
+
 ## Verification & Simulation (Icarus Verilog)
 
 ```powershell
